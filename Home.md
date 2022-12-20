@@ -1,1 +1,1 @@
-Welcome to the nimble-devops-ic-infrastructure wiki!
+This repository contains infrastructure configuration for the [demo application](https://github.com/Nihisil/nimble-devops-ic-app).
